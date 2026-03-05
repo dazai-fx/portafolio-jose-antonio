@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <!-- Metadatos -->
+    <meta charset="UTF-8" />
+    <meta name="author" content="José Antonio" />
+    <meta
+      name="description"
+      content="Portafolio de desarrollador web de José Antonio"
+    />
+    <meta
+      name="keywords"
+      content="HTML, CSS, JavaScript, Angular Java, Spring boot"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- titulo -->
+    <title>José Antonio | Desarrollo web fullstack</title>
+    <!-- favicon -->
+    <link rel="icon" type="image/x-icon" href="images/icono.png" />
+    <!-- Bootstrap 5 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <!-- bootstrap icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik+Dirt&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Barra de navegacion -->
+    <nav class="navbar navbar-expand-md navbar-light">
+      <div class="container-fluid">
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbar-toggler"
+          aria-controls="navbarTogglerDemo01"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbar-toggler">
+          <a class="navbar-brand" href="#"
+            ><img src="images/icono.png" width="50" alt="Logo de la página web"
+          /></a>
+          <!-- aplicando flexbox con clases de bootstrap -->
+          <ul
+            class="navbar-nav d-flex justify-content-center align-items-center"
+          >
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#"
+                >Sobre mí</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Proyectos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Testimonios</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Contacto</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- Seccion Hero -->
+    <section class="hero align-items-stretch text-center">
+      <div
+        class="hero-principal d-flex flex-column justify-content-center align-items-center"
+      >
+        <img
+          class="hero-imagen-perfil rounded-circle"
+          src="images/imagenes-desarrolladores/desarrollador-ejemplo.svg"
+          alt="Foto de José Antonio"
+        />
+        <h1>Hola soy José Antonio</h1>
+        <h2>Desarrollo sitios webs y escribo artículos sobre programación.</h2>
+      </div>
+      <div class="hero-inferior">
+        <img
+          class="hero-inferior-imagen img-fluid"
+          src="images/hero-inferior.svg"
+          alt="Monitor, laptop y logos de HTML, CSS, JavaScript y React"
+        />
+      </div>
+    </section>
+    <!-- Seccion sobre mi -->
+    <section class="sobre-mi seccion-oscura">
+      <div class="contenedor text-center">
+        <h2 class="seccion-titulo">Conoce a José Antonio</h2>
+        <p class="seccion-parrafo">
+          Desarrollador Web Full Stack finalizando la especialización de DAW,
+          con base previa como Administrador en Sistemas ASIR. Enfocado en el
+          ecosistema Java (Spring Boot) y aprendiendo Angular. Aporto
+          experiencia profesional previa en el sector TravelTech (ParatyTech)
+          trabajando con Docker y arquitecturas escalables. Apasionado por
+          aprender nuevas tecnologías y en busca de oportunidades para aplicar y
+          ampliar mis conocimientos en proyectos reales.
+        </p>
+      </div>
+    </section>
+    <!-- Seccion experiencia -->
+    <section class="experiencia seccion-clara">
+      <div class="container text-center">
+        <!-- dividimos cada columna a 4 porque 12/3=4 -->
+        <div class="row">
+          <!-- Instalación y mantenimiento de equipos informaticos y redes -->
+          <div class="columna col-12 col-md-4">
+            <i class="bi bi-cpu-fill rounded-circle"></i>
+            <p class="experiencia-titulo">
+              Instalación y mantenimiento de equipos informaticos y redes
+            </p>
+            <p>
+              Se aprenden habilidades prácticas de informática básica y redes,
+              como montar y reparar ordenadores, instalar y configurar sistemas
+              operativos, administrar redes locales, gestionar usuarios y
+              seguridad básica, detectar y solucionar fallos de hardware o
+              software y dar soporte técnico a usuarios
+            </p>
+            <div class="experiencia-badges">
+              <span class="badge rounded-pill text-bg-primary"
+                >Administrar redes</span
+              >
+              <span class="badge rounded-pill text-bg-primary"
+                >Sistemas operativos</span
+              >
+              <span class="badge rounded-pill text-bg-primary"
+                >Gestionar usuarios</span
+              >
+              <span class="badge rounded-pill text-bg-primary"
+                >Solucionar fallos de hardware y software</span
+              >
+              <span class="badge rounded-pill text-bg-primary"
+                >Soporte técnico</span
+              >
+            </div>
+          </div>
+          <!-- Administración y mantenimiento de sistemas informaticos y redes-->
+          <div class="columna col-12 col-md-4">
+            <i class="bi bi-pc rounded-circle"></i>
+            <p class="experiencia-titulo">
+              Administración y mantenimiento de sistemas informaticos y redes
+            </p>
+            <p>
+              Se desarrollan competencias más avanzadas orientadas a la
+              administración de infraestructuras IT: instalar y administrar
+              servidores, gestionar redes complejas, virtualización, servicios
+              de red (DNS, DHCP, web, correo), seguridad informática,
+              automatización de sistemas y monitorización de infraestructuras
+            </p>
+            <div class="experiencia-badges">
+              <span class="badge rounded-pill text-bg-primary"
+                >Instalar y adminitrar servidores</span
+              >
+              <span class="badge rounded-pill text-bg-primary"
+                >Gestionar redes complejas</span
+              >
+              <span class="badge rounded-pill text-bg-primary"
+                >Seguridad informática</span
+              >
+              <span class="badge rounded-pill text-bg-primary"
+                >Automatizar sistemas</span
+              >
+              <span class="badge rounded-pill text-bg-primary"
+                >Monitorización de infraestructuras</span
+              >
+            </div>
+          </div>
+          <!-- Desarrollo de apliaciones web -->
+          <div class="columna col-12 col-md-4">
+            <i class="bi bi-laptop-fill rounded-circle"></i>
+            <p class="experiencia-titulo">Desarrollo de apliaciones web</p>
+            <p>
+              Se adquieren habilidades de programación y desarrollo web, como
+              crear páginas y aplicaciones web, programar en lenguajes como
+              HTML, CSS, JavaScript y lenguajes de servidor, trabajar con bases
+              de datos, diseñar interfaces, desarrollar APIs, controlar
+              versiones y aplicar metodologías de desarrollo para construir y
+              mantener sitios y plataformas web.
+            </p>
+            <div class="experiencia-badges">
+              <span class="badge rounded-pill text-bg-primary"
+                >Crear páginas webs</span
+              >
+              <span class="badge rounded-pill text-bg-primary"
+                >Crear aplicaciones webs</span
+              >
+              <span class="badge rounded-pill text-bg-primary">HTML</span>
+              <span class="badge rounded-pill text-bg-primary">CSS</span>
+              <span class="badge rounded-pill text-bg-primary">JavaScript</span>
+              <span class="badge rounded-pill text-bg-primary">Java</span>
+              <span class="badge rounded-pill text-bg-primary"
+                >Spring boot</span
+              >
+              <span class="badge rounded-pill text-bg-primary">Angular</span>
+              <span class="badge rounded-pill text-bg-primary"
+                >Desarrollar APIs</span
+              >
+              <span class="badge rounded-pill text-bg-primary">git</span>
+              <span class="badge rounded-pill text-bg-primary"
+                >metodologías de desarrollo</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- seccion proyectos -->
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
